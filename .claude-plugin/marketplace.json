@@ -1,0 +1,10 @@
+{
+  "name": "research-skills",
+  "plugins": [
+    {
+      "name": "research-tools",
+      "description": "学术论文深度解读工具集：从PDF提取图片，生成带图的中文四轮深度解读Markdown文档，并自动转换为飞书文档。",
+      "skills": ["./skills/paper-deep-reader"]
+    }
+  ]
+}
