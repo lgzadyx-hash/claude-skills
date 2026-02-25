@@ -1,9 +1,19 @@
 {
   "name": "research-skills",
+  "owner": {
+    "name": "lgzadyx-hash",
+    "email": ""
+  },
+  "metadata": {
+    "description": "Research tools for academic paper analysis",
+    "version": "1.0.0"
+  },
   "plugins": [
     {
       "name": "research-tools",
       "description": "学术论文深度解读工具集：从PDF提取图片，生成带图的中文四轮深度解读Markdown文档，并自动转换为飞书文档。",
+      "source": "./",
+      "strict": false,
       "skills": ["./skills/paper-deep-reader"]
     }
   ]
